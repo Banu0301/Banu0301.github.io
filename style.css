@@ -19,9 +19,10 @@ a{color:inherit}
 .burger{display:none;background:none;color:var(--text)}
 
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center;padding:5rem 5vw;max-width:1200px;margin:auto}
+.tags{font-weight:700;margin-bottom:1rem;display:inline-block;background:var(--accent);color:var(--accent-text);padding:.35rem .9rem;border-radius:999px;font-size:.95rem}
 .hello{font-weight:700;color:var(--accent);font-size:1.2rem}
 h1{font-size:clamp(3rem,9vw,6.5rem);font-weight:800;letter-spacing:-.03em;margin:.3rem 0 1rem}
-.role{font-size:1.25rem;max-width:34ch;color:var(--muted)}
+.role{font-size:1.2rem;max-width:44ch;color:var(--muted)}
 .btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
 .btn{display:inline-block;padding:.75rem 1.4rem;border:2px solid var(--line);border-radius:10px;font-weight:700;text-decoration:none;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
@@ -57,7 +58,7 @@ h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;margin-bottom:1.8rem}
 .contact .btns{justify-content:center}
 .foot{text-align:center;padding:2rem;border-top:2px solid var(--line);font-size:.9rem}
 
-@media(max-width:800px){
+@media(max-width:900px){
  .hero,.about{grid-template-columns:1fr}
  .hero-photo{max-width:320px;margin:0 16px 16px 0}
  .about-photo{max-width:260px}
