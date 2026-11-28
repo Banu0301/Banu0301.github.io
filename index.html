@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banu Priya P – AI Engineer</title>
+<meta name="description" content="Portfolio and resume of Banu Priya P, AI Engineer (GenAI, RAG, LLM) based in Coimbatore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">Banu Priya P</a>
+  <nav>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="printBtn" type="button">Download resume (PDF)</button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="role">AI Engineer · Coimbatore, India</p>
+    <h1>I build LLM systems that find the right answer, then prove it.</h1>
+    <p class="lead">GenAI, RAG and LLM engineer. I also build CRM/ERP and web solutions for small and medium businesses.</p>
+
+    <form id="askForm" class="ask" autocomplete="off">
+      <label for="q">Search my resume</label>
+      <div class="ask-row">
+        <input id="q" type="text" placeholder="Try: RAG, Python, MCA, freelance">
+        <button type="submit">Search</button>
+      </div>
+      <div class="chips">
+        <button type="button" data-q="rag">rag</button>
+        <button type="button" data-q="python">python</button>
+        <button type="button" data-q="education">education</button>
+        <button type="button" data-q="freelance">freelance</button>
+      </div>
+      <ol id="results" aria-live="polite"></ol>
+    </form>
+  </section>
+
+  <section id="experience" class="block">
+    <h2>Experience</h2>
+    <article class="item" data-chunk>
+      <div class="when">Jul 2025 – Present</div>
+      <div>
+        <h3>AI Engineer, Adam &amp; Eve Inc., Coimbatore</h3>
+        <ul>
+          <li>Build retrieval-augmented generation (RAG) systems with hybrid search and reranking.</li>
+          <li>Set up evaluation runs to measure answer quality before release.</li>
+          <li>Ship production services: LLM gateway, authentication and response caching.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="item" data-chunk>
+      <div class="when">Freelance</div>
+      <div>
+        <h3>Freelance developer and consultant</h3>
+        <ul>
+          <li>AI and software development for small and medium-sized businesses.</li>
+          <li>CRM and ERP sales support, including prospect lists and lead finding for Coimbatore businesses.</li>
+          <li>Website design and development with HTML, CSS and JavaScript.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="projects" class="block">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="proj" data-chunk>
+        <h3>Production RAG platform</h3>
+        <p>Hybrid keyword and vector search, reranking, automated evaluations, plus a gateway with auth and caching.</p>
+        <p class="tags">Python · LLMs · RAG · Evals</p>
+      </article>
+      <article class="proj" data-chunk>
+        <h3>Lead finder for CRM/ERP sales</h3>
+        <p>Builds prospect lists of local businesses so sales outreach starts with the right companies.</p>
+        <p class="tags">Python · Data collection</p>
+      </article>
+      <article class="proj" data-chunk>
+        <h3>Business websites</h3>
+        <p>Responsive websites for small businesses, built with plain HTML, CSS and JavaScript.</p>
+        <p class="tags">HTML · CSS · JavaScript</p>
+      </article>
+    </div>
+    <p class="more"><a href="https://github.com/Banu0301" target="_blank" rel="noopener">See all repositories on GitHub</a></p>
+  </section>
+
+  <section id="skills" class="block" data-chunk>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>GenAI</dt><dd>LLM applications, RAG, prompt design, reranking, evaluation</dd>
+      <dt>Languages</dt><dd>Python, JavaScript, SQL</dd>
+      <dt>Web</dt><dd>HTML, CSS, JavaScript, REST APIs</dd>
+      <dt>Business</dt><dd>CRM and ERP solutions, lead generation</dd>
+    </dl>
+  </section>
+
+  <section id="education" class="block">
+    <h2>Education</h2>
+    <article class="item" data-chunk>
+      <div class="when">2023 – 2025</div>
+      <div>
+        <h3>MCA, Bharathiar University, Coimbatore</h3>
+        <p>Master of Computer Applications.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="contact" class="block">
+    <h2>Contact</h2>
+    <p>Open to AI Engineer roles in Coimbatore, Chennai and Bangalore.</p>
+    <p class="links">
+      <a href="mailto:your-email@example.com">your-email@example.com</a>
+      <a href="https://github.com/Banu0301" target="_blank" rel="noopener">github.com/Banu0301</a>
+      <a href="https://www.linkedin.com/in/your-linkedin" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </section>
+</main>
+<footer>© <span id="yr"></span> Banu Priya P</footer>
+<script src="script.js"></script>
+</body>
+</html>
